@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Belgium Airport Control</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css"/>
+</head>
+<body>
+<header>
+  <h1>✈️ CRL / LGG – Live Control</h1>
+  <select id="airportSelect">
+    <option value="EBCI">Charleroi (CRL)</option>
+    <option value="EBLG">Liège (LGG)</option>
+  </select>
+  <span id="utcTime"></span>
+</header>
+
+<section class="grid">
+  <div class="panel" id="weather"></div>
+  <div class="panel" id="runway"></div>
+  <div class="panel map" id="map"></div>
+</section>
+
+<script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+<script src="sonometers.js"></script>
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
